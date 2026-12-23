@@ -17,4 +17,12 @@
 #       domain: acmeroofing.com.au  # their domain (used for isolation checks)
 #       aliases: Acme, Acme Roofing Co   # comma-separated other names to guard on
 
-clients: []
+clients:
+  - slug: ouhre
+    name: Ouhre
+    domain: ouhre.co
+    aliases: Ouhre, Oúhre, ouhre.co, @ouhre_
+  - slug: imani-freight
+    name: Imani Freight & Logistics
+    domain: imanifreight.com
+    aliases: Imani Freight, Imani Freight & Logistics, ImaniFrt

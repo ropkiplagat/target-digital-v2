@@ -1,0 +1,26 @@
+# clients/ouhre/evidence.yml
+# Ouhre (ouhre.co, @ouhre_) — online luxury fashion brand, Meta Ads + Shopify managed by Target Digital.
+claims:
+  - value: "15 orders"
+    text: "15 orders in 30 days, up from barely any sales before the campaign"
+    source: "Shopify admin, Home dashboard, Last 30 days vs prior 30 days comparison panel, pulled 23 Dec 2026"
+
+  - value: "$3,222"
+    text: "A$3,222 in total sales in 30 days"
+    source: "Shopify admin, Home dashboard, Last 30 days total sales figure, pulled 23 Dec 2026"
+
+  - value: "4.14%"
+    text: "4.14% click-through rate on the Meta ad campaign (last 30 days)"
+    source: "Meta Ads Manager, Ouhre AU Ads account (act_2181708535973403), ad_account-level CTR, last_30d preset, pulled 23 Dec 2026"
+
+  - value: "$0.61"
+    text: "A$0.61 average cost-per-click on the Meta ad campaign (last 30 days)"
+    source: "Meta Ads Manager, Ouhre AU Ads account (act_2181708535973403), ad_account-level CPC, last_30d preset, pulled 23 Dec 2026"
+
+  - value: "1.99x"
+    text: "1.99x purchase ROAS on the Meta ad campaign (last 30 days)"
+    source: "Meta Ads Manager, Ouhre AU Ads account (act_2181708535973403), purchase_roas field, last_30d preset, pulled 23 Dec 2026"
+
+  - value: "10 of 15"
+    text: "10 of the 15 orders (A$2,027.80) directly attributable to the Meta ad campaign"
+    source: "Cross-reference of Shopify order total (15 orders/A$3,222) against Meta Ads omni_purchase/omni_purchase_values for the same last-30-day window, pulled 23 Dec 2026"

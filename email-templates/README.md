@@ -64,7 +64,7 @@ will not scale or stay deliverable for client volume.
   set per client from git.
 
 ## Brand facts baked in (keep consistent with the site)
-- Proof (VERIFIED only): **Wilson W. — Imani Car Sales, Brisbane** (invoice processing 93% faster,
+- Proof (VERIFIED only): **Wilson W. — Imani Car Sales, Melbourne** (invoice processing 98% faster,
   live in 4 days); Joan R. — Imani Mental Health (Lead Gen result). The old outbound testimonial is
   NOT VERIFIED (fabricated) and banned — see `check.py` RETIRED_CLAIMS for the exact strings.
   Never invent metrics.
